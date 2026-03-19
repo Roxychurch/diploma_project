@@ -1,0 +1,5 @@
+Table_Name,Column_Name,Data_Type,Description
+user_profile,user_id,bigint,系统内部唯一自增主键
+user_profile,login_password_hash,varchar(256),用户登录密码的 SHA256 加密哈希值
+user_profile,credit_score,int,通过 API 接口获取的央行个人征信评分
+user_profile,last_login_time,timestamp,用户最后一次登录 App 的时间戳

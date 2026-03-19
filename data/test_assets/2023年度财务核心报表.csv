@@ -1,0 +1,4 @@
+Department,Year,Gross Sales,COGS,Manufacturing Price,Net Profit
+Sales_North,2023,$5000000,$2000000,$1000000,$2000000
+Sales_South,2023,$8500000,$3500000,$1500000,$3500000
+HQ_Operations,2023,$0,$100000,$50000,$-150000

@@ -1,0 +1,9 @@
+{
+    "ticket_id": "INC-2023-8842",
+    "reporter": "wang.qiang",
+    "department": "Backend Dev",
+    "title": "生产数据库查询权限申请",
+    "description": "为了排查昨晚核心交易接口的超时问题，申请临时开放交易流水库的只读权限。当前我的开发机内网 IP 为 172.16.8.105，请网管开通防火墙白名单。",
+    "status": "Pending Approval",
+    "urgency": "High"
+}
